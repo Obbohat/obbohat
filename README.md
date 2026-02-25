@@ -52,8 +52,8 @@ Pandas, NumPy, Data Analysis, Feature Engineering
 
 ## 🌐 Connect With Me
 
-- 🎓 Google Scholar: https://scholar.google.com/citations?user=1DIX5SkAAAAJ&hl=en&oi=ao
-- 💼 LinkedIn: https://www.linkedin.com/in/amirobbohat/
+- 🎓 [My Google Scholar](https://scholar.google.com/citations?user=1DIX5SkAAAAJ&hl=en&oi=ao)
+- 💼 [My LinkedIn](https://www.linkedin.com/in/amirobbohat/)
 - 📧 Email: obbohat@stu.yazd.ac.ir
 
 ---
