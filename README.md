@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm Amirhosein 👋
 
-<!--
-**Obbohat/obbohat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Student in Data Science (AI)  
+🧠 Researcher in RNNs, Transformers & Large Language Models  
+⚙️ Aspiring MLOps Engineer | Machine Learning Engineer  
+📍 Based in Yazd, Iran  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I am a Master's student in Artificial Intelligence with a strong focus on:
+
+- Recurrent Neural Networks (RNNs)
+- Transformer architectures
+- Large Language Models (LLMs)
+- Applied Machine Learning
+- Deep Learning research
+
+
+---
+
+Research interests:
+- Efficient sequence modeling
+- Attention mechanisms
+- Transformer optimization
+
+---
+
+## 🛠️ Technical Skills
+
+Languages:  
+Python, SQL  
+
+ML & DL:  
+PyTorch, TensorFlow, Scikit-learn  
+
+Data:  
+Pandas, NumPy, Data Analysis, Feature Engineering  
+
+
+---
+
+## 📌 Current Focus
+
+- Building end-to-end ML projects  
+- Deploying ML models to production  
+- Strengthening MLOps skillset  
+- Publishing high-quality research  
+
+---
+
+## 🌐 Connect With Me
+
+- 🎓 Google Scholar: https://scholar.google.com/citations?user=1DIX5SkAAAAJ&hl=en&oi=ao
+- 💼 LinkedIn: https://www.linkedin.com/in/amirobbohat/
+- 📧 Email: obbohat@stu.yazd.ac.ir
+
+---
+
+## ⚡ What You'll Find Here
+
+- Research implementations
+- Deep learning experiments
+- Notes & learning resources
+
+---
